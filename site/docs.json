@@ -2,6 +2,19 @@
   "name": "Create Context Graph",
   "description": "AI agents with graph memory, scaffolded in seconds",
   "type": "docs",
+  "designSwitcher": {
+    "title": "Your docs on SaturnDocs",
+    "cta": {
+      "label": "Book a call",
+      "url": "https://book.saturndocs.com/sean/intro"
+    },
+    "designs": [
+      {
+        "label": "Create Context Graph preview",
+        "url": "https://create-context-graph.saturndocs.net"
+      }
+    ]
+  },
   "theme": "default",
   "appearance": {
     "default": "system"
